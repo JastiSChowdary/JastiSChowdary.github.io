@@ -1,0 +1,26 @@
+{
+ "source": "IITM scientist profile (Guidance to Students), last updated 18 Dec 2026. The page's 'Ph.D.s Ongoing' list still names G. Srinivas and Rashmi Kakatkar, who are listed as awarded; only Arti B. Bandgar is kept as ongoing.",
+ "phd_awarded": [
+  {"name": "Amol Vibhute", "thesis": "Interannual to decadal variations of the Asian subtropical westerly jet and its influence on Indian summer monsoon rainfall", "university": "Savitribai Phule Pune University", "date": "May 2026", "guides": "J. S. Chowdary, A. B. Parekh, C. Gnanaseelan", "now": "Postdoctoral Fellow, Seoul, South Korea"},
+  {"name": "Darshna Patekar", "thesis": "The Indo-Western Pacific climate variability and influence on Indian Summer Monsoon rainfall from interannual to interdecadal time scales", "university": "Savitribai Phule Pune University", "date": "Jan 2023", "guides": "J. S. Chowdary, C. Gnanaseelan", "now": "Project Scientist, IITM"},
+  {"name": "K. Prasanna", "thesis": "Northeast Monsoon Rainfall Variability and its Association with the Indo-Pacific Ocean Modes in Observations and Numerical Model Simulations", "university": "Andhra University", "date": "Aug 2022", "guides": "C. V. Naidu, J. S. Chowdary", "now": "Scientist, CSIR Fourth Paradigm Institute (CSIR-4PI)"},
+  {"name": "Rashmi Kakatkar", "thesis": "Understanding the subsurface variability in the Tropical Indian Ocean and its impact on the air-sea interaction in coupled models", "university": "Savitribai Phule Pune University", "date": "Dec 2019", "guides": "C. Gnanaseelan, J. S. Chowdary", "now": "Scientist, IITM"},
+  {"name": "G. Srinivas", "thesis": "Impact of Pacific and Atlantic modes on Indian Summer Monsoon Variability and Indian Ocean Climate", "university": "Andhra University", "date": "Oct 2019", "guides": "J. S. Chowdary, K. V. S. R. Prasad, C. V. Naidu", "now": "Scientist, CSIR-National Institute of Oceanography (CSIR-NIO)"}
+ ],
+ "phd_ongoing": [
+  {"name": "Arti B. Bandgar", "thesis": "Impact of large-scale circulation on Intraseasonal Variability of Monsoon Rainfall over India", "university": "Savitribai Phule Pune University", "role": "Co-guide"}
+ ],
+ "project": [
+  {"name": "T. Gokul", "institution": "Andhra University (Atmospheric Science)", "degree": "M.Tech.", "year": 2018},
+  {"name": "Raj Deepak S. N.", "institution": "Savitribai Phule Pune University (Atmospheric Science)", "degree": "M.Tech.", "year": 2018},
+  {"name": "K. Gopinadh", "institution": "Andhra University (Atmospheric Science)", "degree": "M.Tech.", "year": 2017},
+  {"name": "Anusanker C. P.", "institution": "Kerala University of Fisheries and Ocean Studies (Oceanic Science)", "degree": "M.Sc.", "year": 2017},
+  {"name": "Arvind Rajendra Pagire", "institution": "National Institute of Technology, Rourkela (Atmospheric Science)", "degree": "M.Sc.", "year": 2017},
+  {"name": "T. S. D. Bhavani", "institution": "Andhra University (Oceanic Science)", "degree": "Ph.D. (external)", "year": 2017},
+  {"name": "Archana P. Sagalgile", "institution": "Savitribai Phule Pune University (Atmospheric Science)", "degree": "M.Sc.", "year": 2016},
+  {"name": "H. Sree Harsha", "institution": "Andhra University (Atmospheric Science)", "degree": "M.Tech.", "year": 2015},
+  {"name": "G. Srinivas", "institution": "Andhra University (Oceanic Science)", "degree": "M.Tech.", "year": 2014},
+  {"name": "Arti B. Bandgar", "institution": "University of Pune (Atmospheric Science)", "degree": "M.Tech.", "year": 2013},
+  {"name": "Nisha John", "institution": "Kannur University (Atmospheric Science)", "degree": "PGDCS", "year": 2012}
+ ]
+}

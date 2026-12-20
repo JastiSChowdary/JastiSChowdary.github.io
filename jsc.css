@@ -1,0 +1,44 @@
+/* Additions for this site on top of css/style.css (shared design). Uses the same colour variables. */
+
+/* Research cards: an icon panel in place of the picture used on the shared design */
+.jsc-card { height: 100%; }
+.jsc-card-icon {
+  height: 140px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--accent); font-size: 3rem;
+}
+
+/* Edited book */
+.jsc-book { display: grid; grid-template-columns: 200px 1fr; gap: 2rem; align-items: start; }
+.jsc-book-cover {
+  aspect-ratio: 2 / 3; border-radius: 6px; padding: 1.2rem 1rem; box-shadow: var(--shadow-md);
+  background: linear-gradient(160deg, var(--primary), #0b1a2e); color: #fff;
+  display: flex; flex-direction: column; gap: .6rem; font-family: Montserrat, sans-serif;
+}
+.jsc-book-t1 { font-weight: 700; font-size: 1.05rem; line-height: 1.25; }
+.jsc-book-t2 { color: var(--accent); font-size: .85rem; }
+.jsc-book-ed { margin-top: auto; font-size: .75rem; opacity: .85; }
+.jsc-chapters li { margin-bottom: .5rem; font-size: .95rem; }
+@media (max-width: 767px) {
+  .jsc-book { grid-template-columns: 1fr; }
+  .jsc-book-cover { max-width: 180px; margin: 0 auto; }
+}
+
+/* Publication tools */
+.jsc-pub-tools { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin: 1.5rem 0; }
+.jsc-pub-tools input { flex: 1 1 280px; }
+.jsc-pub-tools select { flex: 0 0 150px; }
+.jsc-pub-count { font-size: .9rem; color: var(--secondary); }
+.jsc-doi { font-size: .85rem; white-space: nowrap; margin-left: .25rem; }
+.jsc-pubs li[hidden] { display: none; }
+.jsc-source { font-size: .9rem; margin-top: 1.5rem; color: #666; }
+
+/* Students tables and service panels */
+.jsc-table { font-size: .92rem; }
+.jsc-table th { color: var(--primary); white-space: nowrap; }
+.jsc-panel { background: #fff; border-radius: 10px; padding: 1.5rem; box-shadow: var(--shadow-sm); height: 100%; }
+.jsc-panel h5 { color: var(--primary); }
+.jsc-panel h5 i { color: var(--secondary); margin-right: .4rem; }
+
+/* The IITM portrait is small (223x303): keep it from being enlarged beyond its own size */
+.about-photo { max-width: 223px; object-fit: cover; }
